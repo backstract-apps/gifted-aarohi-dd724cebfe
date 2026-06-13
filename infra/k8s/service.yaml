@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gifted-aarohi-dd724cebfe-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: gifted-aarohi-dd724cebfe
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
